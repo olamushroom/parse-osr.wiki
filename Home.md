@@ -1,4 +1,4 @@
-### Install
+## Install
 ```sh
 npm i parse-osr
 ```
