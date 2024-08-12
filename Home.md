@@ -7,15 +7,20 @@ npm i parse-osr
 import * as osr from "parse-osr";
 import { readFileSync } from "node:fs";
 
+// Read replay file
 const replay = readFileSync("path/to/replay_file.osr");
 
-// Parse into an array
+// Parse replay into an array
 const data = osr.parse(replay);
 
-// Parse into an array (no replay data);
+// Parse replay into an array (only replay info, no replay data)
 const info = osr.parse(replay, true);
 
+// Decode parsed replay
+const decoded = osr.decode(data, {
+  
+});
 
-
-console.log(data);
+// Use object instead of array for parsed replay
+const obj = osr.objectify(data);
 ```
