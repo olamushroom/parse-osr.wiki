@@ -2,6 +2,7 @@
 ```sh
 npm i parse-osr
 ```
+
 # Usage
 ```js
 import * as osr from "parse-osr";
@@ -28,3 +29,8 @@ const decoded = osr.decode(data, options);
 // Use object instead of array for parsed replay
 const obj = osr.objectify(data);
 ```
+
+# Status
+- Nodejs ✅
+- Deno ❔
+- Bun ☠️
