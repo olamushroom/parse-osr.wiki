@@ -1,9 +1,8 @@
-# Install
+# Usage
 ```sh
 npm i parse-osr
 ```
 
-# Usage
 ```js
 import * as osr from "parse-osr";
 import { readFileSync } from "node:fs";
