@@ -17,9 +17,13 @@ const data = osr.parse(replay);
 const info = osr.parse(replay, true);
 
 // Decode parsed replay
-const decoded = osr.decode(data, {
-  
-});
+const options = {
+  lifeBar: true,
+  mods: true,
+  replayData: true,
+  time: true
+}
+const decoded = osr.decode(data, options);
 
 // Use object instead of array for parsed replay
 const obj = osr.objectify(data);
