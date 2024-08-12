@@ -18,9 +18,9 @@ const info = osr.parse(replay, true);
 
 // Decode parsed replay
 const options = {
-  lifeBar: true,
+  lifeBar: false,
   mods: true,
-  replayData: true,
+  replayData: false,
   time: true
 }
 const decoded = osr.decode(data, options);
