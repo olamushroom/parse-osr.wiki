@@ -23,7 +23,6 @@ const options = {
   replayData: true,
   time: true
 }
-
 const decoded = osr.decode(data, options);
 
 // Use object instead of array for parsed replay
