@@ -30,6 +30,6 @@ const obj = osr.objectify(data);
 ```
 
 # Status
-- Nodejs ✅
-- Deno ❔
-- Bun ☠️
+- Nodejs: ✅
+- 🦕: ❔
+- 🥟: ☠️
