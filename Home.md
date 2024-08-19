@@ -1,5 +1,6 @@
 # Usage
 ```sh
+# Install
 npm i parse-osr
 ```
 
