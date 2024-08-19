@@ -5,7 +5,7 @@ npm i parse-osr
 
 ```js
 import * as osr from "parse-osr";
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 
 // Read replay file
 const replay = readFileSync("path/to/replay_file.osr");
@@ -27,6 +27,12 @@ const decoded = osr.decode(data, options);
 
 // Use object instead of array for parsed replay
 const obj = osr.objectify(data);
+
+// Write replay data to txt file
+writeFileSync("./data.txt", obj.replayData);
+
+// Write replay info to json file
+writeFileSync("./info.json", JSON.stringify(osr.objectify(info));
 ```
 
 # Status
