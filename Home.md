@@ -28,9 +28,6 @@ const decoded = osr.decode(data, options);
 // Use object instead of array for parsed replay
 const obj = osr.objectify(data);
 
-// Inspect parsed replay
-console.log(obj);
-
 // Write replay data to txt file
 writeFileSync("path/to/data.txt", obj.data);
 
