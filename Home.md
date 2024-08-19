@@ -29,7 +29,7 @@ const decoded = osr.decode(data, options);
 const obj = osr.objectify(data);
 
 // Write replay data to txt file
-writeFileSync("./data.txt", obj.replayData);
+writeFileSync("./data.txt", obj.data);
 
 // Write replay info to json file
 writeFileSync("./info.json", JSON.stringify(osr.objectify(info));
