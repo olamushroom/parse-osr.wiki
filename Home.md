@@ -1,9 +1,10 @@
 # Usage
+1. Install the package:
 ```sh
-# Install
 npm i parse-osr
 ```
 
+2. Write some code:
 ```js
 import * as osr from "parse-osr";
 import { readFileSync, writeFileSync } from "node:fs";
