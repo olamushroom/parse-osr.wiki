@@ -38,6 +38,6 @@ writeFileSync("path/to/info.json", JSON.stringify(osr.objectify(info));
 ```
 
 # Status
-- Nodejs: ✅
+- 🐢: ✅
 - 🦕: ❔
 - 🥟: ☠️
